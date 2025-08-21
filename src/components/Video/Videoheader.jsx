@@ -16,4 +16,8 @@ const Videoheader = () => {
   );
 };
 
+<<<<<<< HEAD
 export default Videoheader;
+=======
+export default Videoheader;
+>>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c

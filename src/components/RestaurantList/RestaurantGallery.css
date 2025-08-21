@@ -12,7 +12,11 @@
   width: 100%;
   min-height: 100vh;
   padding: 80px 40px;
+<<<<<<< HEAD
   margin-top: 50px;
+=======
+
+>>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
 }
 
 .restaurant-gallery__header {
@@ -177,4 +181,8 @@
   .restaurant-gallery__subtitle {
     letter-spacing: 1px;
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
