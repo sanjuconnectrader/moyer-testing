@@ -1,13 +1,8 @@
-<<<<<<< HEAD
-=======
-// FeaturedWork.jsx
->>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
 import React from 'react';
 import { motion } from 'framer-motion';
 import './Featuredwork.css';
 
 const items = [
-<<<<<<< HEAD
   { src: './f1.jpg', },
   { src: './f2.jpg', },
   { src: './f3.jpg', },
@@ -21,62 +16,6 @@ const items = [
   
 
 
-=======
-  {
-    src: './f1.jpg',
-    title: 'Corporate Branding Reel',
-    category: 'Brand Identity',
-    alt: 'Still frame from our Corporate Branding video reel'
-  },
-  {
-    src: './f2.jpg',
-    title: 'Product Launch Promo',
-    category: 'Promotional Video',
-    alt: 'Key visual for a Product Launch promotional video'
-  },
-  {
-    src: './f3.jpg',
-    title: 'Event Highlights',
-    category: 'Event Coverage',
-    alt: 'Highlights montage from a recent client event'
-  },
-  {
-    src: './f4.jpg',
-    title: 'Social Media Teaser',
-    category: 'Social Media',
-    alt: 'Teaser clip screenshot intended for social media distribution'
-  },
-  {
-    src: './f5.jpg',
-    title: 'Documentary Snippet',
-    category: 'Documentary',
-    alt: 'Documentary snippet showcasing storytelling footage'
-  },
-  {
-    src: './f6.jpg',
-    title: 'Testimonial Compilation',
-    category: 'Testimonials',
-    alt: 'Compilation of client testimonial videos'
-  },
-  {
-    src: './f7.jpg',
-    title: 'Animated Explainer',
-    category: 'Animation',
-    alt: 'Frame from an animated explainer video'
-  },
-  {
-    src: './f8.jpg',
-    title: 'Drone Aerial Footage',
-    category: 'Cinematography',
-    alt: 'Aerial shot captured by drone'
-  },
-  {
-    src: './f9.jpg',
-    title: 'Creative Montage',
-    category: 'Creative Edit',
-    alt: 'Artistic montage sequence still'
-  },
->>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
 ];
 
 const containerVariants = {
@@ -148,11 +87,7 @@ const FeaturedWork = () => (
             <div className="fw-image-container">
               <img
                 src={item.src}
-<<<<<<< HEAD
                 alt={item.title}
-=======
-                alt={item.alt}
->>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
                 loading="lazy"
                 className="fw-image"
               />
@@ -167,17 +102,10 @@ const FeaturedWork = () => (
           </motion.figure>
         ))}
       </motion.div>
-<<<<<<< HEAD
 
 
-=======
->>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
     </div>
   </section>
 );
 
-<<<<<<< HEAD
 export default FeaturedWork;
-=======
-export default FeaturedWork;
->>>>>>> 4558a338d5743e7961bc6332b208d97dac5f5c0c
